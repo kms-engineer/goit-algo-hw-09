@@ -45,5 +45,4 @@ Where `n` is the number of coin denominations.
 - Higher memory O(amount) and time O(amount × n) requirements
 - Better suited for smaller amounts
 
-### Recommendation
 For cash register systems with standard coin denominations [50, 25, 10, 5, 2, 1], the **Greedy algorithm** is the better choice due to much faster execution and identical results.
